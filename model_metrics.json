@@ -1,0 +1,112 @@
+{
+  "sentiment_accuracy": 0.6578044596912521,
+  "category_accuracy": 1.0,
+  "sentiment_report": {
+    "negative": {
+      "precision": 0.5641025641025641,
+      "recall": 0.5301204819277109,
+      "f1-score": 0.546583850931677,
+      "support": 166.0
+    },
+    "neutral": {
+      "precision": 0.631578947368421,
+      "recall": 0.648,
+      "f1-score": 0.6396841066140178,
+      "support": 500.0
+    },
+    "positive": {
+      "precision": 0.7142857142857143,
+      "recall": 0.71,
+      "f1-score": 0.7121364092276831,
+      "support": 500.0
+    },
+    "accuracy": 0.6578044596912521,
+    "macro avg": {
+      "precision": 0.6366557419188998,
+      "recall": 0.6293734939759036,
+      "f1-score": 0.6328014555911259,
+      "support": 1166.0
+    },
+    "weighted avg": {
+      "precision": 0.657438556147593,
+      "recall": 0.6578044596912521,
+      "f1-score": 0.6574984366856851,
+      "support": 1166.0
+    }
+  },
+  "category_report": {
+    "การจัดส่ง (Delivery)": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 82.0
+    },
+    "ชมการบริการ": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 104.0
+    },
+    "ชมรสชาติอาหาร": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 110.0
+    },
+    "ชมสถานที่/บรรยากาศ": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 115.0
+    },
+    "ติชมอาหารและบริการ": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 75.0
+    },
+    "บริการไม่ดี": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 82.0
+    },
+    "สอบถามข้อมูลร้าน": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 56.0
+    },
+    "สอบถามเมนูอาหาร": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 51.0
+    },
+    "สอบถามโปรโมชั่น": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 51.0
+    },
+    "อาหารได้ไม่ตรง/ช้า": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 74.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 800.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 800.0
+    }
+  }
+}

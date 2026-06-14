@@ -1,0 +1,5 @@
+﻿metric,before,after,formula
+Response Rate,,,customers_replied / messages_sent * 100
+Engagement Rate,,,interactions / total_customers * 100
+Retention Rate,,,returning_customers / total_customers * 100
+Average Reply Time,,,average(response_timestamp - customer_message_timestamp)
